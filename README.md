@@ -1,73 +1,18 @@
-# ImaginED-attendance-analytics
-Business Intelligence dashboard analyzing attendance trends, engagement metrics, and program effectiveness using Power BI, SQL, and KPI reporting.
----
+# School attendance and engagement
 
-## Project Overview
+[Explore the dashboard files](dashboard/)
 
-This project was designed to evaluate relationships between attendance, engagement, and program participation across multiple educational support programs.
+**Where should a program director look first when participation drops?** This project uses synthetic records to compare attendance and engagement across schools and programs. The source data was prepared with Mockaroo and spreadsheets, modeled in PostgreSQL and analyzed in Power BI with DAX.
 
-The dashboard provides visibility into:
-- attendance trends
-- student engagement levels
-- school participation metrics
-- absence rates
-- program effectiveness
-- engagement vs attendance relationships
+## Results and interpretation
 
----
+The sample shows approximately **51% attendance**, **49% absence** and a **2.92 average engagement score**. The relationship between engagement and attendance varies across programs. Check the scoring scale and sample size before ranking sites.
 
-## Tools & Technologies
+## How to investigate
 
-- Power BI
-- SQL
-- DAX
-- Excel
+1. Start with a school and reporting period. Count attendance records by status and inspect missing or unexpected values.
+2. Join attendance to programs by program ID and programs to schools by school ID. Confirm that the joins preserve the attendance count.
+3. Compare programs within the same school and period. Show attendance counts beside rates so small groups remain visible.
+4. Review low-attendance, high-engagement programs with coordinators. Ask about schedule conflicts and access before changing the curriculum.
 
----
-
-## Dashboard Features
-
-### Program Effectiveness Analysis
-Analyzed relationships between engagement scores and attendance rates across educational programs.
-
-### Attendance Distribution
-Compared attendance levels across participating schools and educational sites.
-
-### Engagement Analysis
-Evaluated student engagement performance across multiple enrichment and intervention programs.
-
-### Attendance Status Reporting
-Tracked present vs absent participation metrics across schools.
-
----
-
-## Key Findings
-
-- Attendance rate measured approximately 51%
-- Absence rate measured approximately 49%
-- Average engagement score measured 2.92
-- Engagement and attendance relationships varied significantly between programs
-
----
-
-## Dataset Disclaimer
-
-This project uses a synthetic dataset generated for portfolio and demonstration purposes.
-
-The data was structured to simulate attendance and engagement reporting scenarios commonly used in nonprofit and educational program analytics.
-
----
-
-## Repository Structure
-
-```text
-dashboard/
-documentation/
-sql/
-```
-
----
-
-## Dashboard Preview
-
-Dashboard files are available in the `/dashboard` folder.
+Attendance records describe participation opportunities. They do not establish the number of distinct students or the causal effect of a program.
