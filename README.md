@@ -1,7 +1,7 @@
 # School attendance and engagement
 
-**[Karl Davis · All 10 projects](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio)**  
-[Ellie Receptionist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/ellie) · [AI Research Workflow](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/research) · [n8n Waitlist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/waitlist) · [Zayis Business Tools](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/zayis)
+**[Karl Davis · All 10 projects](https://github.com/kdavis46)**  
+[Ellie Receptionist](https://github.com/kdavis46/ellie-receptionist) · [AI Research Workflow](https://github.com/kdavis46/ai-research-workflow) · [n8n Waitlist](https://github.com/kdavis46/n8n-waitlist-automation) · [Zayis Business Tools](https://github.com/kdavis46/zayis-business-tools)
 
 [View dashboard](dashboard/ImaginED%20Dashboard.pdf) · [Power BI source](dashboard/ImaginED.pbix) · [SQL](sql/)
 
