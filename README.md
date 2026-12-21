@@ -1,5 +1,8 @@
 # School attendance and engagement
 
+**[Karl Davis · All 10 projects](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio)**  
+[Ellie Receptionist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/ellie) · [AI Research Workflow](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/research) · [n8n Waitlist](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/waitlist) · [Zayis Business Tools](https://github.com/kdavis46/karithru-agentic-system/tree/main/portfolio/zayis)
+
 [View dashboard](dashboard/ImaginED%20Dashboard.pdf) · [Power BI source](dashboard/ImaginED.pbix) · [SQL](sql/)
 
 **Where should a program director look first when participation drops?** This project uses synthetic records to compare attendance and engagement across schools and programs. The source data was prepared with Mockaroo and spreadsheets, modeled in PostgreSQL and analyzed in Power BI with DAX.
