@@ -1,7 +1,7 @@
 # School attendance and engagement
 
 **[Karl Davis · Project portfolio](https://github.com/kdavis46)**  
-[Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder) · [Ellie Receptionist](https://github.com/kdavis46/ellie-receptionist) · [AI Research Workflow](https://github.com/kdavis46/ai-research-workflow) · [n8n Waitlist](https://github.com/kdavis46/n8n-waitlist-automation) · [Zayis Business Tools](https://github.com/kdavis46/zayis-business-tools)
+[Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder) · [Ellie Receptionist](https://github.com/kdavis46/ellie-receptionist) · [n8n Waitlist](https://github.com/kdavis46/n8n-waitlist-automation) · [Zayis Business Tools](https://github.com/kdavis46/zayis-business-tools)
 
 [View dashboard](dashboard/ImaginED%20Dashboard.pdf) · [Power BI source](dashboard/ImaginED.pbix) · [SQL](sql/)
 
