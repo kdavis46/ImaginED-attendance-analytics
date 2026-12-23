@@ -10,13 +10,14 @@ CREATE TABLE programs (
 );
 
 CREATE TABLE attendance (
-    attendance_id TEXT PRIMARY KEY,
+    row_id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    attendance_id TEXT NOT NULL,
     student_id TEXT,
     program_id TEXT,
     session_date DATE,
     status VARCHAR(50),
-    duration_minutes INTEGER,
-    engagement_score NUMERIC(3,2),
+    engagement_score TEXT,
+    session_type TEXT,
 
     FOREIGN KEY (program_id)
     REFERENCES programs(program_id)

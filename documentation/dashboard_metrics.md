@@ -1,34 +1,17 @@
-# Dashboard Metrics
+# How to read the measures
 
-## Total Attendance
+The 897 records contain 562 distinct attendance IDs. The field named student_id holds program-like labels, so it cannot support a unique student count. The school is the location of the joined program. Use program_id for this join.
 
-```DAX
-Total Attendance = COUNT(attendance[attendance_id])
-```
-
-## Total Absences
-
-```DAX
-Total Absences =
-CALCULATE(
-    COUNT(attendance[attendance_id]),
-    attendance[status] = "Absent"
-)
-```
-
-## Attendance Rate
+The average covers all records, including absences. For a question about engagement among participants, filter to present records first.
 
 ```DAX
 Attendance Rate =
 DIVIDE(
-    [Present Attendance],
-    [Total Attendance]
+    CALCULATE(COUNTROWS('public attendance'), 'public attendance'[status] = "present"),
+    COUNTROWS('public attendance')
 )
+
+Avg Engagement Score = AVERAGE('public attendance'[Engagement Score Numeric])
 ```
 
-## Average Engagement Score
-
-```DAX
-Average Engagement Score =
-AVERAGE(attendance[engagement_score])
-```
+The SQL maps bad, needs improvement, fair, good and great to 1 through 5.
